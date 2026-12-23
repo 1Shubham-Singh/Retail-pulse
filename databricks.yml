@@ -1,0 +1,12 @@
+bundle:
+  name: retail-pulse
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-387efd14-f5a9.cloud.databricks.com
